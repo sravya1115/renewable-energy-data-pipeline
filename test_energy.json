@@ -1,0 +1,14 @@
+[
+    {
+      "site_id": "site_001",
+      "timestamp": "2026-03-16T10:00:00Z",
+      "energy_generated_kwh": 120.5,
+      "energy_consumed_kwh": 90.2
+    },
+    {
+      "site_id": "site_002",
+      "timestamp": "2026-03-16T10:00:00Z",
+      "energy_generated_kwh": -10.0,
+      "energy_consumed_kwh": 50.0
+    }
+  ]
